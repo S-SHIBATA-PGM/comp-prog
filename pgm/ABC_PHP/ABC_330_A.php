@@ -4,8 +4,8 @@ $line = fgets($stream);
 const space = ' ';
 [, $L] = array_map('intval', explode(space, trim($line)));
 $line = fgets($stream);
-$A = array_map('intval', explode(space, trim($line)));
 fclose($stream);
+$A = array_map('intval', explode(space, trim($line)));
 echo count(
     array_filter(
         $A,
