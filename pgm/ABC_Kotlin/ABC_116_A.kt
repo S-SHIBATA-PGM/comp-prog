@@ -23,7 +23,7 @@ const val space: String = " "
 const val two: Int = 2
 
 fun main() {
-    val (AB: Int, BC: Int, CA: Int) = readln().split(space).map { it.toInt() }
+    val (AB: Int, BC: Int, _) = readln().split(space).map { it.toInt() }
     println(AB * BC / two)
     kotlin.system.exitProcess(0)
 }
