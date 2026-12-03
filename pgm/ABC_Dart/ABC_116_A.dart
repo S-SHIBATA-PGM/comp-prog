@@ -6,12 +6,12 @@ import 'dart:io';
 // import 'dart:typed_data';
 
 void main() {
-  final [int AB, int BC, int CA] = stdin
+  final [int ab, int bc, _] = stdin
       .readLineSync()!
       .split(' ')
       .map(int.parse)
       .toList();
   const int two = 2;
-  print(AB * BC ~/ two);
+  print(ab * bc ~/ two);
   exit(0);
 }
