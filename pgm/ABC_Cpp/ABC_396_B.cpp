@@ -1,0 +1,44 @@
+#include <bits/stdc++.h>
+
+#define __STDC_FORMAT_MACROS
+#define p64 PRId64
+
+#define FOR(i, a, b) for (int i = (a); i < (b); ++i)
+#define REP(i, n) FOR (i, 0, n)
+#define ALL(f, x, ...)                                                         \
+    ([&] (decltype ((x)) ALL) {                                                \
+        return f (begin (ALL), end (ALL), ##__VA_ARGS__);                      \
+    }) (x)
+
+using namespace std;
+using ll = int64_t;
+using i128 = __int128_t;
+
+int main() {
+    ios::sync_with_stdio (false);
+    cin.tie (nullptr);
+    int Q;
+    cin >> Q;
+    constexpr string_view yn = "\n";
+    constexpr int one = 1;
+    constexpr int two = 2;
+    constexpr int hundred = 100;
+    constexpr int zero = 0;
+    stack<int> stk;
+    REP (i, hundred) {
+        stk.push (zero);
+    }
+    REP (i, Q) {
+        int query;
+        cin >> query;
+        if (query == one) {
+            int val;
+            cin >> val;
+            stk.push (val);
+        } else if (query == two) {
+            cout << stk.top() << yn;
+            stk.pop();
+        }
+    }
+    return 0;
+}
