@@ -7,12 +7,12 @@ import 'dart:typed_data';
 
 void main() {
   final int X = int.parse(stdin.readLineSync()!);
-  const String YES = 'YES';
-  const String NO = 'NO';
+  const String yes = 'YES';
+  const String no = 'NO';
   const int three = 3;
   const int five = 5;
   const int seven = 7;
   final Int32List shichigosan = Int32List.fromList([seven, five, three]);
-  print(shichigosan.contains(X) ? YES : NO);
+  print(shichigosan.contains(X) ? yes : no);
   exit(0);
 }
