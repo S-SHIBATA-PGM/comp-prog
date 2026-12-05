@@ -1,0 +1,17 @@
+// import 'dart:collection';
+// import 'dart:convert';
+import 'dart:io';
+// import 'package:intl/intl.dart';
+// import 'dart:math';
+// import 'dart:typed_data';
+
+void main() {
+  final [int X, int Y] = stdin
+      .readLineSync()!
+      .split(' ')
+      .map(int.parse)
+      .toList();
+  const int two = 2;
+  print(X + Y ~/ two);
+  exit(0);
+}
