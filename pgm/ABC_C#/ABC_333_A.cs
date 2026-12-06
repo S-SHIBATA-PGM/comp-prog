@@ -10,7 +10,7 @@ class Program
 {
     static void Main()
     {
-        string sN = Console.ReadLine()!.Trim();
+        string sN = Console.ReadLine();
         int N = int.Parse(sN);
         Console.WriteLine(string.Concat(Enumerable.Repeat(sN, N)));
         Environment.Exit(0);
