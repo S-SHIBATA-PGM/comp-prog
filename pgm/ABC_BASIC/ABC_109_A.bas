@@ -13,7 +13,8 @@ Dim As UInteger A, B
 Input A, B
 Const Yes As String = "Yes"
 Const No As String = "No"
-If A * B Mod 2 Then
+Const two As UInteger = 2U
+If A * B Mod two Then
     Print Yes
 Else
     Print No
