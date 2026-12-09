@@ -8,8 +8,8 @@ import java.io.*;
 public class Main {
     public static void main (String[] args) throws Exception {
         FastScanner sc = new FastScanner();
-        final int N = sc.nextInt();
-        final int M = sc.nextInt();
+        sc.nextInt();
+        sc.nextInt();
         final String S = sc.nextString();
         final String T = sc.nextString();
         sc.close();
