@@ -7,7 +7,6 @@ $delim = [string[]]@($cr, $lf, $blank)
 $splitOpt = [System.StringSplitOptions]::RemoveEmptyEntries
 $token = [Console]::In.ReadToEnd().Split($delim, $splitOpt)
 $idx = $zero
-$idx = $zero
 $H = [uint32]$token[$idx++]
 $W = [uint32]$token[$idx++]
 $Q = [uint32]$token[$idx++]
