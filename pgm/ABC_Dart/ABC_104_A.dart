@@ -14,17 +14,17 @@ class RatingType {
 
 void main() {
   final int R = int.parse(stdin.readLineSync()!);
-  const String ABC = 'ABC';
-  const String ARC = 'ARC';
-  const String AGC = 'AGC';
+  const String abc = 'ABC';
+  const String arc = 'ARC';
+  const String agc = 'AGC';
   const int oneThousandTwoHundred = 1200;
   const int twoThousandEightHundred = 2800;
   const List<RatingType> rating = [
-    RatingType(threshold: oneThousandTwoHundred, contest: ABC),
-    RatingType(threshold: twoThousandEightHundred, contest: ARC),
+    RatingType(threshold: oneThousandTwoHundred, contest: abc),
+    RatingType(threshold: twoThousandEightHundred, contest: arc),
   ];
   final String contest =
-      rating.where((item) => item.threshold > R).firstOrNull?.contest ?? AGC;
+      rating.where((item) => item.threshold > R).firstOrNull?.contest ?? agc;
   print(contest);
   exit(0);
 }
