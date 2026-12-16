@@ -25,3 +25,4 @@ If length > zero Then
     Next ps
 End If
 Print strO
+End 0
