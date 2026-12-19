@@ -7,7 +7,7 @@ yn <- "\n"
 one <- 1L
 d_limit_val <- 1000000000.0
 d_one <- 1.0
-token_idx = one
+token_idx <- one
 N <- token[token_idx]
 token_idx <- token_idx + one
 M <- token[token_idx] |>
